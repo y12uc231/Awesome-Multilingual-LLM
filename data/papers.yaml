@@ -19917,3 +19917,11 @@
   acl: 2026.emnlp-main.920
   arxiv: "2608.22363"
   note: Builds an eight-language medical VQA benchmark revealing scenario-dependent cross-lingual degradation in LVLMs, and MedVL-XLRepE, training-free steering toward English representations, with gains up to 6.33%.
+- title: Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers
+  date: 2024-02
+  authors: Xie et al.
+  venue: NAACL 2024
+  section: codeswitching
+  acl: 2024.naacl-short.5
+  arxiv: "2402.17914"
+  note: Extracts distinguishing lexical features across Mandarin, Italian, and Low Saxon dialects without human experts using post-hoc and intrinsic interpretability methods on dialect classifiers.
