@@ -1,6 +1,6 @@
 # Tasks & Modalities
 
-[⬅ Back to the main list](../README.md) · 875 papers, newest first within each section.
+[⬅ Back to the main list](../README.md) · 876 papers, newest first within each section.
 
 *Translation, code-switching, knowledge, retrieval, low-resource languages, speech, vision, code and domain applications.*
 
@@ -9,7 +9,7 @@
 - [Code-Switching, Dialects & Transliteration](#code-switching-dialects--transliteration) (58)
 - [Cross-lingual Knowledge, Factuality & Consistency](#cross-lingual-knowledge-factuality--consistency) (77)
 - [Multilingual Retrieval, Embeddings & RAG](#multilingual-retrieval-embeddings--rag) (62)
-- [Low-Resource & Endangered Languages](#low-resource--endangered-languages) (39)
+- [Low-Resource & Endangered Languages](#low-resource--endangered-languages) (40)
 - [Multilingual Speech & Audio LLMs](#multilingual-speech--audio-llms) (102)
 - [Multilingual & Multicultural Vision-Language Models](#multilingual--multicultural-vision-language-models) (144)
 - [Code & Structured Data](#code--structured-data) (21)
@@ -578,6 +578,7 @@
 - `2024` **[ChatGPT Label: Comparing the Quality of Human-Generated and LLM-Generated Annotations in Low-Resource Language NLP Tasks](https://doi.org/10.1109/ACCESS.2024.3402809)** — Nasution & Onan · *IEEE Access 2024*<br>Compares human and LLM-generated annotations for topic, sentiment and emotion classification in Turkish, Indonesian and Minangkabau; LLM labels compete on sentiment but trail humans on harder tasks.
 - `2023-09` **[NusaWrites: Constructing High-Quality Corpora for Underrepresented and Extremely Low-Resource Languages](https://aclanthology.org/2023.ijcnlp-main.60/)** — Cahyawijaya et al. · *IJCNLP 2023* · [[arXiv](https://arxiv.org/abs/2309.10661)]<br>NusaWrites: benchmark for 12 underrepresented Indonesian local languages; paragraphs written by native speakers beat online scraping and human translation in lexical diversity and cultural content.
 - `2023-09` **[A Benchmark for Learning to Translate a New Language from One Grammar Book](https://arxiv.org/abs/2309.16575)** — Tanzer et al. · *ICLR 2023*<br>MTOB: benchmark for English-Kalamang translation (under 200 speakers) learned from one grammar book; LLM baselines reach 44.7/45.8 chrF versus 51.6/57.0 for a human learner.
+- `2023-01` **[Noisy Parallel Data Alignment](https://aclanthology.org/2023.findings-eacl.111/)** — Xie & Anastasopoulos · *Findings of EACL 2023* · [[arXiv](https://arxiv.org/abs/2301.09685)]<br>Extends awesome-align with OCR noise simulation and structural biasing for noisy endangered and low-resource parallel corpora, reducing alignment error rate by up to 59.6%.
 
 [⬆ Back to top](#)
 
