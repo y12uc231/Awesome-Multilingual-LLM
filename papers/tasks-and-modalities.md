@@ -1,12 +1,12 @@
 # Tasks & Modalities
 
-[⬅ Back to the main list](../README.md) · 875 papers, newest first within each section.
+[⬅ Back to the main list](../README.md) · 876 papers, newest first within each section.
 
 *Translation, code-switching, knowledge, retrieval, low-resource languages, speech, vision, code and domain applications.*
 
 - [Machine Translation with LLMs](#machine-translation-with-llms) (261)
 - [Translation & Generation Evaluation with LLMs](#translation--generation-evaluation-with-llms) (39)
-- [Code-Switching, Dialects & Transliteration](#code-switching-dialects--transliteration) (58)
+- [Code-Switching, Dialects & Transliteration](#code-switching-dialects--transliteration) (59)
 - [Cross-lingual Knowledge, Factuality & Consistency](#cross-lingual-knowledge-factuality--consistency) (77)
 - [Multilingual Retrieval, Embeddings & RAG](#multilingual-retrieval-embeddings--rag) (62)
 - [Low-Resource & Endangered Languages](#low-resource--endangered-languages) (39)
@@ -376,6 +376,7 @@
 - `2024-05` **[Evaluating Code-Switching Translation with Large Language Models](https://aclanthology.org/2024.lrec-main.565/)** — Huzaifah et al. · *LREC-COLING 2024*<br>Benchmarks six LLMs on seven code-switching translation datasets; GPT-4 and GPT-3.5 are strong relative to supervised and commercial MT, and GPT-4 is robust across code-switching conditions.
 - `2024-04` **[Does Generative AI speak Nigerian-Pidgin?: Issues about Representativeness and Bias for Multilingualism in LLMs](https://aclanthology.org/2025.findings-naacl.85/)** — Adelani et al. · *Findings of NAACL 2025* · [[arXiv](https://arxiv.org/abs/2404.19442)]<br>Shows Nigerian Pidgin (Naija) and West African Pidgin English differ in word order and vocabulary, and generative AI operates only on the latter, leaving Naija underrepresented.
 - `2024-03` **[DIALECTBENCH: A NLP Benchmark for Dialects, Varieties, and Closely-Related Languages](https://arxiv.org/abs/2403.11009)** — FAISAL et al.<br>DIALECTBENCH: aggregates 10 text-level tasks covering 281 language varieties, showing performance disparities between standard and non-standard varieties.
+- `2024-02` **[Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers](https://aclanthology.org/2024.naacl-short.5/)** — Xie et al. · *NAACL 2024* · [[arXiv](https://arxiv.org/abs/2402.17914)]<br>Extracts distinguishing lexical features across Mandarin, Italian, and Low Saxon dialects without human experts using post-hoc and intrinsic interpretability methods on dialect classifiers.
 - `2024-01` **[MedSumm: A Multimodal Approach to Summarizing Code-Mixed Hindi-English Clinical Queries](https://arxiv.org/abs/2401.01596)** — Ghosh et al. · *European Conference on Information Retrieval 2024*<br>MMCQS: Hindi-English code-mixed medical queries paired with images, plus MedSumm, an LLM and VLM framework showing visual information improves medical question summaries.
 - `2024` **[PhonATe: Impact of Type-Written Phonological Features of African American Language on Generative Language Modeling Tasks](https://openreview.net/forum?id=rXEwxmnGQs)** — Deas et al. · *COLM 2024*<br>PhonATe: synthetically adds type-written phonological features of African American Language to text, showing their impact on generative models; fine-tuning with them lowers perceived bias on downstream tasks.
 - `2024` **[Can LLMs Handle Low-Resource Dialects? A Case Study on Translation and Common Sense Reasoning in Šariš](https://aclanthology.org/2024.vardial-1.11/)** — Ondrejová & Šuppa · *VARDIAL 2024 (workshop)*<br>Case study on Šariš, a Slovak dialect: uses LLMs zero-shot and for data augmentation in Slovak-Šariš translation and introduces ŠarišCOPA for commonsense reasoning.
