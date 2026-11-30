@@ -19917,3 +19917,11 @@
   acl: 2026.emnlp-main.920
   arxiv: "2608.22363"
   note: Builds an eight-language medical VQA benchmark revealing scenario-dependent cross-lingual degradation in LVLMs, and MedVL-XLRepE, training-free steering toward English representations, with gains up to 6.33%.
+- title: Noisy Parallel Data Alignment
+  date: 2023-01
+  authors: Xie & Anastasopoulos
+  venue: Findings of EACL 2023
+  section: low_resource
+  acl: 2023.findings-eacl.111
+  arxiv: "2301.09685"
+  note: Extends awesome-align with OCR noise simulation and structural biasing for noisy endangered and low-resource parallel corpora, reducing alignment error rate by up to 59.6%.
